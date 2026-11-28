@@ -1,0 +1,13 @@
+Infectious Disease Formulary Guidelines (Doc FORM-INF v2.4)
+
+Section FORM-INF-1.1 Amoxicillin
+Amoxicillin is a Tier 1 penicillin-class antibiotic. Contraindicated in documented penicillin anaphylaxis.
+
+Section FORM-INF-2.1 Fluconazole
+Fluconazole is a Tier 1 triazole antifungal. Fluconazole is a potent CYP2C9 inhibitor. Co-prescription with Warfarin is a major interaction: INR may rise by 50 percent or more within 5 days. If co-prescription is unavoidable, warfarin dose reduction and INR monitoring every 2 to 3 days are required under SOP-ANT-4 clause 4.3. Prescribers must document the interaction check.
+
+Section FORM-INF-2.2 Ketoconazole
+Ketoconazole is a Tier 3 restricted antifungal. Contraindicated with Apixaban and with QT-prolonging drugs. Requires infectious disease approval.
+
+Section FORM-INF-3.1 Clarithromycin
+Clarithromycin is a Tier 2 macrolide antibiotic. Clarithromycin inhibits CYP3A4 and interacts with Warfarin, raising INR. Azithromycin is the preferred alternative for patients on Warfarin.

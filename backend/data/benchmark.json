@@ -1,0 +1,278 @@
+[
+ {
+  "id": "q1",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "claims",
+  "question": "Does CPT 85610 require pre-authorization?",
+  "gold_answer": "No. No pre-authorization is required for CPT 85610.",
+  "gold_evidence": [
+   "CLM-ADJ-2.1"
+  ],
+  "gold_entities": [
+   "CPT 85610"
+  ]
+ },
+ {
+  "id": "q2",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "claims",
+  "question": "What does ICD-10 code Z79.01 denote?",
+  "gold_answer": "Long-term (current) use of anticoagulants.",
+  "gold_evidence": [
+   "CLM-ADJ-1.1"
+  ],
+  "gold_entities": [
+   "Z79.01"
+  ]
+ },
+ {
+  "id": "q3",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "privacy",
+  "question": "How long must PHI access logs be retained?",
+  "gold_answer": "6 years.",
+  "gold_evidence": [
+   "REG-PRIV-3.1"
+  ],
+  "gold_entities": [
+   "Audit Logs"
+  ]
+ },
+ {
+  "id": "q4",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "clinical",
+  "question": "What is the target INR range for warfarin?",
+  "gold_answer": "2.0 to 3.0.",
+  "gold_evidence": [
+   "FORM-CARD-1.1"
+  ],
+  "gold_entities": [
+   "Warfarin"
+  ]
+ },
+ {
+  "id": "q5",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "privacy",
+  "question": "Within how many days must a PHI breach be reported to affected individuals?",
+  "gold_answer": "Within 60 days of discovery.",
+  "gold_evidence": [
+   "REG-PRIV-3.2"
+  ],
+  "gold_entities": [
+   "Breach Notification"
+  ]
+ },
+ {
+  "id": "q6",
+  "category": "multi_hop_2",
+  "hops": 2,
+  "practice_area": "clinical",
+  "question": "A patient on warfarin is prescribed fluconazole. How often must INR be checked?",
+  "gold_answer": "Every 2 to 3 days until stable for two consecutive readings (SOP-ANT-4.3), because fluconazole inhibits CYP2C9 and raises INR.",
+  "gold_evidence": [
+   "FORM-INF-2.1",
+   "SOP-ANT-4.3"
+  ],
+  "gold_entities": [
+   "Fluconazole",
+   "Warfarin"
+  ]
+ },
+ {
+  "id": "q7",
+  "category": "multi_hop_2",
+  "hops": 2,
+  "practice_area": "clinical",
+  "question": "Which antibiotic is the preferred alternative for a warfarin patient who cannot take clarithromycin, and why is clarithromycin a problem?",
+  "gold_answer": "Azithromycin; clarithromycin inhibits CYP3A4 and raises INR with warfarin.",
+  "gold_evidence": [
+   "FORM-INF-3.1",
+   "FORM-CARD-1.2"
+  ],
+  "gold_entities": [
+   "Clarithromycin",
+   "Warfarin",
+   "Azithromycin"
+  ]
+ },
+ {
+  "id": "q8",
+  "category": "multi_hop_3",
+  "hops": 3,
+  "practice_area": "claims",
+  "question": "A patient on warfarin is prescribed fluconazole and needs extra INR tests. Are these additional PT/INR tests covered, under which CPT code, and is the annual frequency limit applied?",
+  "gold_answer": "Yes. CPT 85610 is covered; extra tests triggered by a documented drug interaction under SOP-ANT-4.3 are exempt from the 12-per-year limit and need no pre-authorization.",
+  "gold_evidence": [
+   "FORM-INF-2.1",
+   "SOP-ANT-4.3",
+   "CLM-ADJ-2.1"
+  ],
+  "gold_entities": [
+   "Fluconazole",
+   "Warfarin",
+   "PT/INR",
+   "CPT 85610"
+  ]
+ },
+ {
+  "id": "q9",
+  "category": "multi_hop_3",
+  "hops": 3,
+  "practice_area": "clinical",
+  "question": "Which antifungal is contraindicated with the DOAC alternative to warfarin, and what approval does that antifungal need?",
+  "gold_answer": "Ketoconazole is contraindicated with apixaban; it is Tier 3 restricted, requires infectious disease approval and pre-authorization.",
+  "gold_evidence": [
+   "FORM-CARD-3.1",
+   "FORM-INF-2.2",
+   "CLM-ADJ-3.1"
+  ],
+  "gold_entities": [
+   "Apixaban",
+   "Ketoconazole"
+  ]
+ },
+ {
+  "id": "q10",
+  "category": "multi_hop_2",
+  "hops": 2,
+  "practice_area": "privacy",
+  "question": "Can anticoagulation clinic staff view INR results of any patient under the minimum necessary rule, and how long are those access logs kept?",
+  "gold_answer": "No, only for patients under their care; access logs are retained for 6 years.",
+  "gold_evidence": [
+   "REG-PRIV-4.1",
+   "REG-PRIV-3.1"
+  ],
+  "gold_entities": [
+   "Anticoagulation Clinic",
+   "Audit Logs"
+  ]
+ },
+ {
+  "id": "q11",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "claims",
+  "question": "What does ICD-10 code B37.9 denote?",
+  "gold_answer": "Candidiasis, unspecified.",
+  "gold_evidence": [
+   "CLM-ADJ-1.1"
+  ],
+  "gold_entities": [
+   "B37.9"
+  ]
+ },
+ {
+  "id": "q12",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "claims",
+  "question": "How many PT/INR tests per year are covered without review?",
+  "gold_answer": "Up to 12 tests per year are covered without review.",
+  "gold_evidence": [
+   "CLM-ADJ-2.1"
+  ],
+  "gold_entities": [
+   "CPT 85610"
+  ]
+ },
+ {
+  "id": "q13",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "clinical",
+  "question": "What INR level requires same-day physician review?",
+  "gold_answer": "INR above 4.5 requires same-day physician review.",
+  "gold_evidence": [
+   "SOP-ANT-4.4"
+  ],
+  "gold_entities": [
+   "INR"
+  ]
+ },
+ {
+  "id": "q14",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "claims",
+  "question": "Within how many hours are urgent pre-authorization requests decided?",
+  "gold_answer": "Within 24 hours.",
+  "gold_evidence": [
+   "CLM-ADJ-3.1"
+  ],
+  "gold_entities": [
+   "Pre-authorization"
+  ]
+ },
+ {
+  "id": "q15",
+  "category": "single_hop",
+  "hops": 1,
+  "practice_area": "privacy",
+  "question": "What consent does DISHA require compared with HIPAA for disclosing PHI?",
+  "gold_answer": "HIPAA requires written consent for non-TPO disclosure; DISHA requires explicit digital consent that may be withdrawn at any time.",
+  "gold_evidence": [
+   "REG-PRIV-2.1"
+  ],
+  "gold_entities": [
+   "DISHA",
+   "HIPAA"
+  ]
+ },
+ {
+  "id": "q16",
+  "category": "multi_hop_2",
+  "hops": 2,
+  "practice_area": "clinical",
+  "question": "What is the interaction between amiodarone and warfarin, and which SOP clause governs monitoring for interacting drugs?",
+  "gold_answer": "Amiodarone increases warfarin exposure (reduce dose 30 to 50 percent, weekly INR for 6 weeks); SOP-ANT-4.3 governs interacting-drug monitoring.",
+  "gold_evidence": [
+   "FORM-CARD-2.1",
+   "SOP-ANT-4.3"
+  ],
+  "gold_entities": [
+   "Amiodarone",
+   "Warfarin"
+  ]
+ },
+ {
+  "id": "q17",
+  "category": "multi_hop_2",
+  "hops": 2,
+  "practice_area": "clinical",
+  "question": "Which formulary tier is ketoconazole, and what must happen before it can be prescribed and how fast is the decision?",
+  "gold_answer": "Tier 3 restricted; needs infectious disease approval and pre-authorization, decided within 72 hours (24 hours if urgent).",
+  "gold_evidence": [
+   "FORM-INF-2.2",
+   "CLM-ADJ-3.1"
+  ],
+  "gold_entities": [
+   "Ketoconazole",
+   "Pre-authorization"
+  ]
+ },
+ {
+  "id": "q18",
+  "category": "multi_hop_3",
+  "hops": 3,
+  "practice_area": "claims",
+  "question": "A patient with atrial fibrillation (ICD-10 I48.0) is on warfarin. What test monitors it, which CPT code bills that test, and what is the target range?",
+  "gold_answer": "PT/INR testing (SOP-ANT-4.2), billed under CPT 85610 (covered with I48.0 or Z79.01), target INR 2.0 to 3.0.",
+  "gold_evidence": [
+   "FORM-CARD-1.1",
+   "SOP-ANT-4.2",
+   "CLM-ADJ-2.1"
+  ],
+  "gold_entities": [
+   "Warfarin",
+   "PT/INR",
+   "CPT 85610"
+  ]
+ }
+]

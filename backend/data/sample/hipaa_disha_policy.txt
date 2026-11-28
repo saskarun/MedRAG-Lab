@@ -1,0 +1,16 @@
+Healthcare Regulatory and Data Privacy Policy (Doc REG-PRIV v4.0): HIPAA and DISHA
+
+Section REG-PRIV-1.1 Protected Health Information
+PHI includes names, dates of birth, medical record numbers, phone numbers, email addresses, social security numbers and any identifier linked to health data. PHI must be redacted from all AI assistant outputs.
+
+Section REG-PRIV-2.1 Consent
+Written patient consent is required before PHI disclosure for purposes other than treatment, payment, or healthcare operations under HIPAA 45 CFR 164.508. DISHA requires explicit digital consent that may be withdrawn at any time.
+
+Section REG-PRIV-3.1 Audit Mandates
+Access logs for PHI systems must be retained for 6 years. Compliance audits are performed annually, and access reviews quarterly.
+
+Section REG-PRIV-3.2 Breach Notification
+Breaches affecting PHI must be reported to affected individuals within 60 days of discovery. Breaches affecting 500 or more individuals must be reported to the regulator and media within 60 days.
+
+Section REG-PRIV-4.1 Minimum Necessary
+Staff may access only the minimum PHI necessary. Anticoagulation clinic staff may access INR results only for patients under their care.

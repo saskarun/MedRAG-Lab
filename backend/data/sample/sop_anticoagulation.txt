@@ -1,0 +1,13 @@
+Hospital Standard Operating Procedure SOP-ANT-4: Anticoagulation Monitoring (v5.0)
+
+Clause SOP-ANT-4.1 Scope
+This SOP applies to all inpatients and outpatients on Warfarin or other vitamin K antagonists.
+
+Clause SOP-ANT-4.2 Routine Monitoring
+Routine PT/INR testing is performed at initiation, weekly until stable, then every 4 weeks. The PT/INR test is billed under CPT 85610.
+
+Clause SOP-ANT-4.3 Interacting Drug Monitoring
+When a patient on Warfarin is prescribed an interacting drug (including Fluconazole, Clarithromycin, Metronidazole, Amiodarone), INR must be checked every 2 to 3 days until stable for two consecutive readings. The prescriber must notify the anticoagulation clinic within 24 hours. Additional PT/INR tests due to drug interactions are considered medically necessary.
+
+Clause SOP-ANT-4.4 Escalation
+INR above 4.5 requires same-day physician review. INR above 10 requires immediate reversal protocol activation.

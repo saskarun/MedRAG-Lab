@@ -1,0 +1,13 @@
+Claims Adjudication and Provider Network Policy (Doc CLM-ADJ v6.2)
+
+Section CLM-ADJ-1.1 ICD-10 Coding
+ICD-10 I48.0 denotes paroxysmal atrial fibrillation. ICD-10 Z79.01 denotes long-term (current) use of anticoagulants. ICD-10 D68.32 denotes hemorrhagic disorder due to extrinsic circulating anticoagulants. ICD-10 B37.9 denotes candidiasis, unspecified.
+
+Section CLM-ADJ-2.1 CPT 85610 Prothrombin Time
+CPT 85610 (prothrombin time / PT-INR) is covered when linked to diagnosis Z79.01 or I48.0. Up to 12 tests per year are covered without review. Tests beyond 12 per year require medical necessity documentation, but tests triggered by a documented drug interaction under SOP-ANT-4.3 are exempt from the frequency limit. No pre-authorization is required for CPT 85610.
+
+Section CLM-ADJ-3.1 Pre-authorization
+Pre-authorization is required for CPT 93306 (echocardiogram) and for any Tier 3 restricted drug such as Ketoconazole. Pre-authorization decisions are issued within 72 hours; urgent requests within 24 hours.
+
+Section CLM-ADJ-4.1 Out-of-Network Exceptions
+Out-of-network claims are paid at 60 percent of the allowed amount unless the service is emergency care or no in-network provider is available within 50 miles. Out-of-network anticoagulation clinic visits require a network exception form (NET-EX-2).

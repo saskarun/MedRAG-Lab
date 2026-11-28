@@ -1,0 +1,13 @@
+Cardiology Formulary Guidelines (Doc FORM-CARD v3.1)
+
+Section FORM-CARD-1.1 Warfarin
+Warfarin is an approved oral vitamin K antagonist anticoagulant on Tier 1 of the hospital formulary. Indicated for stroke prevention in atrial fibrillation (ICD-10 I48.0) and venous thromboembolism. Target INR range is 2.0 to 3.0. Warfarin is monitored via the PT/INR test as defined in SOP-ANT-4.
+
+Section FORM-CARD-1.2 Warfarin Contraindications
+Warfarin is contraindicated in active major bleeding, pregnancy, and severe uncontrolled hypertension. Concomitant use with Fluconazole, Metronidazole or Clarithromycin is a major interaction because these agents inhibit CYP2C9 or CYP3A4 and raise INR. See FORM-INF-2.1 for the anti-infective side of this interaction.
+
+Section FORM-CARD-2.1 Amiodarone
+Amiodarone is a Tier 2 antiarrhythmic used for atrial fibrillation rhythm control. Amiodarone increases warfarin exposure; warfarin dose must be reduced by 30 to 50 percent and INR checked weekly for the first 6 weeks per SOP-ANT-4.
+
+Section FORM-CARD-3.1 Apixaban
+Apixaban is a Tier 2 direct oral anticoagulant (DOAC) alternative to warfarin for atrial fibrillation. Apixaban does not require INR monitoring. Apixaban is contraindicated with strong dual CYP3A4 and P-gp inhibitors such as Ketoconazole.
